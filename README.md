@@ -2,7 +2,7 @@
 
 App web para preparar un examen de nivel de inglés (A1 a B2), pensada para hispanohablantes del Perú. HTML, CSS y JavaScript sin dependencias.
 
-- 10 bloques con 50 lecciones, vocabulario, diálogos, lecturas y 200 preguntas de examen escritas, además de listening
+- 10 bloques con 53 lecciones, vocabulario, diálogos, lecturas y 215 preguntas de examen escritas, además de listening
 - Diagnóstico, simulacro cronometrado y repaso de errores
 - Pronunciación con reconocimiento de voz y voces del navegador (mejor en Microsoft Edge)
 - Tutor conversacional opcional con la API de Claude, usando tu propia clave

@@ -225,4 +225,42 @@ L("Formación de palabras", ["Los exámenes de nivel B2 piden transformar una ra
 ["The price has risen ___.", "significantly", "significant", "significance", "Adverbio."],
 ["Many people ___ with this idea.", "disagree", "are disagree", "don't agreed", "Verbo negativo."]
 ]);
+add("b2", [
+L("In, on, at para el tiempo (guía completa)", ["Piensa de lo grande a lo preciso: in para periodos largos, on para un día concreto, at para un momento exacto.", "Con next, last, this y every no se usa preposición: next Monday, last year, this morning."],
+[["Preposición", "Se usa con", "Palabras"], ["in", "siglos, años, meses, estaciones, partes del día", "in 2026, in December, in summer, in the morning"], ["on", "días, fechas, un día + parte", "on Friday, on 24th December, on Monday morning, on my birthday"], ["at", "horas y momentos", "at 7:00, at noon, at night, at the weekend, at Christmas"], ["sin preposición", "next, last, this, every, today, tomorrow", "next week, last night, every day"]],
+[["The exam is on Thursday at nine in the morning.", "El examen es el jueves a las nueve de la mañana."], ["I was born in 2001, on the third of May.", "Nací en 2001, el tres de mayo."], ["See you next Friday.", "Nos vemos el próximo viernes."]],
+[["On next Monday.", "Next Monday.", "Con next no va preposición."], ["In the night.", "At night.", "Es una excepción fija."]])
+], [
+["The course starts ___ January.", "in", "on", "at", "Mes: in."],
+["I have class ___ Monday morning.", "on", "in", "at", "Día + parte del día: on."],
+["The shops close ___ noon.", "at", "in", "on", "Momento exacto: at."],
+["We'll meet ___ Friday.", "next", "on next", "in next", "Con next no va preposición."],
+["It's very cold here ___ winter.", "in", "on", "at", "Estación: in."]
+]);
+
+add("b3", [
+L("In, on, at para lugares y transporte (guía completa)", ["In es dentro de un espacio; on es sobre una superficie o línea; at es un punto o una actividad.", "En transporte: on para los que puedes caminar dentro (bus, train, plane) y on para bicicleta o moto; in para car y taxi. Para el medio usa by: by bus, pero on foot."],
+[["Preposición", "Idea", "Palabras"], ["in", "dentro de", "in Peru, in Juliaca, in the room, in a car, in a taxi, in the newspaper"], ["on", "superficie o línea", "on the table, on the wall, on the second floor, on Avenue Zelandia, on the bus, on TV, on the internet"], ["at", "punto o actividad", "at home, at work, at school, at the door, at the bus stop, at the airport"], ["sin preposición", "movimiento", "go home, come here"]],
+[["I live in Juliaca, on San Martín street.", "Vivo en Juliaca, en la calle San Martín."], ["She's at work, not at home.", "Está en el trabajo, no en casa."], ["I saw it on the internet.", "Lo vi en internet."], ["We went by bus, but he was in a taxi.", "Fuimos en bus, pero él iba en taxi."]],
+[["In the bus.", "On the bus.", "Transporte público: on."], ["Go to home.", "Go home.", "Home no lleva to."], ["In the TV.", "On TV.", "Pantallas y medios: on."]])
+], [
+["My keys are ___ the table.", "on", "in", "at", "Superficie: on."],
+["She is waiting ___ the bus stop.", "at", "in", "on", "Punto: at."],
+["The office is ___ the third floor.", "on", "in", "at", "Pisos: on."],
+["I left my bag ___ the taxi.", "in", "on", "at", "Car y taxi: in."],
+["They watched the news ___ TV.", "on", "in", "at", "on TV."]
+]);
+
+add("b7", [
+L("Palabras que exigen una preposición", ["Muchos verbos y adjetivos llevan una preposición fija que no sale de traducir. Se memorizan juntos y son muy preguntados."],
+[["Preposición", "Con verbos", "Con adjetivos"], ["on", "depend on, rely on, focus on", "keen on"], ["in", "believe in, succeed in, participate in", "interested in"], ["at", "look at, arrive at", "good at, bad at, surprised at"], ["for", "wait for, apply for, ask for", "responsible for, famous for"], ["to", "listen to, belong to", "married to, similar to"], ["of", "consist of, think of", "afraid of, proud of, tired of"], ["with", "agree with", "happy with, satisfied with"]],
+[["It depends on the weather.", "Depende del clima."], ["I'm interested in mining software.", "Me interesa el software minero."], ["She is married to a doctor.", "Está casada con un médico."], ["Thank you for waiting for me.", "Gracias por esperarme."]],
+[["It depends of you.", "It depends on you.", "Depend on."], ["Married with her.", "Married to her.", "Married to."], ["I'm waiting you.", "I'm waiting for you.", "Wait for."]])
+], [
+["He is very good ___ mathematics.", "at", "in to", "for", "good at."],
+["Are you interested ___ this job?", "in", "on", "for", "interested in."],
+["It all depends ___ the price.", "on", "of", "from", "depend on."],
+["I'm proud ___ my family.", "of", "for", "with", "proud of."],
+["Please listen ___ the recording.", "to", "at", "on", "listen to."]
+]);
 })();
